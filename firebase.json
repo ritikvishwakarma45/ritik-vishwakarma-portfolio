@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "anil-sen",
+    "site": "ritik-vishwakarma",
     "public": "dist/anil-portfolio/browser",
     "ignore": [
       "firebase.json",
