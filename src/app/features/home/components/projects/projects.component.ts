@@ -29,7 +29,7 @@ export class ProjectsComponent implements AfterViewInit {
     { key: 'all', label: 'All Projects' },
     { key: 'web', label: 'Web Apps' },
     { key: 'mobile', label: 'Mobile Apps' },
-    { key: 'fullstack', label: 'Full Stack' }
+    // { key: 'fullstack', label: 'Full Stack' }
   ];
 
   constructor() {}

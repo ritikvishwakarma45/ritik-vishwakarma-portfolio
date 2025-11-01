@@ -1,8 +1,8 @@
 {
   "name": "anil-portfolio",
   "version": "1.0.0",
-  "description": "Professional portfolio website for Anil Sen - Web & Application Developer",
-  "author": "Anil Sen",
+  "description": "Professional portfolio website for Ritik Vishwakarma - Web & Application Developer",
+  "author": "Ritik Vishwakarma",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",

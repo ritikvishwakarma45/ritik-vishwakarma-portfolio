@@ -1,4 +1,4 @@
-# Anil Sen - Portfolio Website
+# Ritik Vishwakarma - Portfolio Website
 
 A modern, responsive, and accessible portfolio website built with Angular 20, showcasing professional experience, skills, and projects. Features smooth animations, dark/light theme support, and optimized performance.
 
@@ -327,7 +327,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-**Anil Sen**
+**Ritik Vishwakarma**
 - Email: [anil@example.com](mailto:anil@example.com)
 - LinkedIn: [linkedin.com/in/vishalkumar](https://linkedin.com/in/vishalkumar)
 - GitHub: [github.com/vishalkumar](https://github.com/vishalkumar)

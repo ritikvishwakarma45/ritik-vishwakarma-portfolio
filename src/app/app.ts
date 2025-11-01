@@ -13,7 +13,7 @@ import { PerformanceMonitorComponent } from './shared/components/performance-mon
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class App implements OnInit {
-  title = 'Anil Sen';
+  title = 'Ritik Vishwakarma';
 
   private titleService = inject(Title);
   private performanceService = inject(PerformanceService);

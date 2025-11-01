@@ -1,20 +1,20 @@
 {
   "personalInfo": {
-    "name": "Anil Sen",
-    "title": "UI/UX and Web Developer",
-    "email": "senanil9998@gmail.com",
-    "phone": "+91-9993768668",
+    "name": "Ritik Vishwakarma",
+    "title": "Web & Application Developer",
+    "email": "rv4559751@gmail.com",
+    "phone": "+91-6265595895",
     "location": "Indore (M.P.)",
-    "dateOfBirth": "11-11-1998",
-    "linkedin": "https://linkedin.com/in/anil-sen-118b9a177",
-    "github": "https://github.com/anilQuadralyst",
-    "website": "https://anil-sen.web.app/",
-    "bio": "Results-driven UI/UX and Web Developer with 2 years of hands-on experience designing, developing, and deploying high-quality web and mobile applications. Skilled in Angular, Ionic, TypeScript, HTML, CSS, Bootstrap, Figma, Penpot, Node.js, Firebase (including Cloud Functions), and RxJS. Experienced in architecting responsive UI/UX, implementing scalable backend solutions, and integrating RESTful APIs. Strong problem-solver and collaborative team player with a commitment to writing clean, maintainable code. Successfully delivered multiple end-to-end projects on schedule. Seeking to leverage technical expertise and agile development practices to drive innovation and excellence in dynamic development teams.",
-    "profileImage": "/assets/images/Anil_logo.png",
-    "resumeUrl": "/assets/documents/Anil_Sen_Resume_(2025).pdf",
+    "dateOfBirth": "05-03-2002",
+    "linkedin": "https://www.linkedin.com/in/ritik-vishwakarma-63a9892b1",
+    "github": "https://github.com/ritikvishwakarma45",
+    "website": "https://vishalkumar.dev",
+    "bio": "Results-driven Angular and Ionic Developer with 2 years of hands-on experience designing, developing, and deploying high-quality web and mobile applications. Expertise in Angular, Ionic, Node.js, MongoDB, Firebase (including Cloud Functions), and RxJS. Proven ability to architect responsive UI/UX, implement scalable backend solutions, and integrate RESTful APIs. Strong problem-solver and collaborative team player committed to writing clean, maintainable code. Successfully delivered four end-to-end projects on schedule. Seeking to leverage technical proficiency and agile methodologies to drive innovation and excellence in dynamic development teams.",
+    "profileImage": "/assets/images/profile.jpg",
+    "resumeUrl": "/assets/documents/Ritik-Resume.pdf",
     "yearsOfExperience": 2,
     "statistics": {
-      "projectsCompleted": 13,
+      "projectsCompleted": 15,
       "happyClients": 12,
       "technologiesMastered": 10
     }
@@ -81,9 +81,21 @@
       "icon": "assets/svg/skills/nodejs.svg"
     },
     {
+      "name": "Express",
+      "category": "backend",
+      "description": "Node.js web application framework",
+      "icon": "assets/svg/skills/express.svg"
+    },
+    {
       "name": "MongoDB",
       "category": "backend",
       "description": "NoSQL database for modern applications",
+      "icon": "assets/svg/skills/mongoDb.svg"
+    },
+    {
+      "name": "Mongoose",
+      "category": "backend",
+      "description": "MongoDB object modeling for Node.js",
       "icon": "assets/svg/skills/mongoDb.svg"
     },
     {
@@ -99,6 +111,12 @@
       "icon": "assets/svg/skills/firebase.svg"
     },
     {
+      "name": "JWT",
+      "category": "backend",
+      "description": "JSON Web Tokens for authentication",
+      "icon": "assets/svg/skills/jwt.svg"
+    },
+    {
       "name": "VS Code",
       "category": "tools",
       "description": "Code editor for development",
@@ -111,10 +129,28 @@
       "icon": "assets/svg/skills/github.svg"
     },
     {
+      "name": "Xcode",
+      "category": "tools",
+      "description": "iOS development IDE",
+      "icon": "assets/svg/skills/xcode.svg"
+    },
+    {
       "name": "Android Studio",
       "category": "tools",
       "description": "Android development IDE",
       "icon": "assets/svg/skills/android-studio.svg"
+    },
+    {
+      "name": "Capacitor",
+      "category": "tools",
+      "description": "Native mobile app runtime",
+      "icon": "assets/svg/skills/capacitor.svg"
+    },
+    {
+      "name": "Cordova",
+      "category": "tools",
+      "description": "Mobile app development platform",
+      "icon": "assets/svg/skills/cordova.svg"
     },
     {
       "name": "JSON Server",
@@ -134,38 +170,32 @@
       "id": "1",
       "icon": "assets/svg/experience/quadralyst.svg",
       "company": "Quadralyst Pvt. Ltd.",
-      "position": "UI/UX And Web Developer",
-      "startDate": "2024-08",
+      "position": "Junior Developer",
+      "startDate": "2024-03",
       "endDate": null,
-      "description": "Developing responsive web and mobile applications using Angular, Ionic, HTML, CSS, Bootstrap, and Firebase, with expertise in UI/UX design, wireframing, and prototyping using Figma and Penpot",
+      "description": "Leading frontend development initiatives and mentoring junior developers",
       "responsibilities": [
-        "Designed and developed scalable web and mobile applications using Angular, Ionic, and TypeScript",
-        "Implemented pixel-perfect responsive designs and optimized application performance across devices",
-        "Integrated RESTful APIs and Firebase services for authentication, storage, and real-time updates",
-        "Collaborated with cross-functional teams including designers, QA, and backend developers to deliver high-quality solutions",
-        "Conducted code reviews, shared best practices, and mentored junior developers to improve team productivity"
+        "Architected and developed scalable web applications using Angular and TypeScript",
+        "Implemented responsive designs and optimized application performance",
+        "Collaborated with cross-functional teams to deliver high-quality solutions",
+        "Mentored junior developers and conducted code reviews"
       ],
       "achievements": [
-        "Enhanced application performance by up to 40% through code optimization and efficient state management (RxJS)",
-        "Successfully delivered 13+ end-to-end projects within deadlines and aligned with client expectations",
-        "Reduced bug reports by 60% by implementing robust testing, debugging, and error-handling strategies",
-        "Built reusable UI components and templates that improved development speed by 30%"
+        "Improved application performance by 40% through optimization techniques",
+        "Successfully delivered 15+ projects on time and within budget",
+        "Reduced bug reports by 60% through comprehensive testing strategies"
       ],
       "technologies": [
         "Angular",
         "TypeScript",
         "Ionic",
-        "HTML",
-        "CSS",
-        "Bootstrap",
+        "Capacitor",
+        "Cordova",
         "RxJS",
         "Angular Material",
         "Firebase",
-        "Firebase Cloud Functions",
+        "Firebase Cloud",
         "Android Studio",
-        "Figma",
-        "Penpot",
-        "Git",
         "AnalogJS"
       ],
       "location": "Indore (M.P.)",
@@ -173,12 +203,12 @@
     },
     {
       "id": "2",
-      "icon": "assets/svg/experience/Mordern.png",
-      "company": "Modern Technology Pvt. Ltd.",
-      "position": "UI/UX And Web Developer",
+      "icon": "assets/svg/experience/stepping-stone.png",
+      "company": "The Stepping Stone",
+      "position": "Frontend Developer",
       "startDate": "2023-06",
-      "endDate": "2024-06",
-      "description": "Developing responsive web and mobile applications using HTML, CSS, Bootstrap, JavaScript, PHP, MySQL, React, WordPress, and Laravel, with expertise in UI/UX design and performance optimization",
+      "endDate": "2024-02",
+      "description": "Developed user interfaces and enhanced user experience for web applications",
       "responsibilities": [
         "Built responsive web applications using Angular and modern CSS frameworks",
         "Integrated RESTful APIs and managed application state",
@@ -186,26 +216,24 @@
         "Participated in agile development processes and sprint planning"
       ],
       "achievements": [
-        "Demonstrated strong commitment to delivering high-quality, user-centric web solutions, resulting in a 35% increase in overall user engagement",
-        "Proactively developed a reusable component library that reduced development time by 25% and improved project scalability",
-        "Took ownership of multiple end-to-end web projects, ensuring timely delivery and alignment with client objectives",
-        "Consistently implemented modern UI/UX practices that enhanced usability, visual appeal, and brand identity across all platforms"
+        "Improved user engagement by 35% through UX enhancements",
+        "Reduced development time by 25% through reusable component library"
       ],
       "technologies": [
-        "PHP",
+        "Angular",
         "JavaScript",
-        "HTML",
-        "CSS",
         "Bootstrap",
         "SCSS",
         "Node.js",
-        "Laravel",
-        "MySQL",
-        "React",
+        "Express",
+        "MongoDB",
+        "Mongoose",
+        "JWT",
+        "MVC",
         "JSON Server"
       ],
       "location": "Indore (M.P.)",
-      "companyUrl": "https://mitsafe.com/"
+      "companyUrl": "https://steppingstone.in/"
     }
   ],
   "projects": [
@@ -252,105 +280,18 @@
       ]
     },
     {
-      "id": "2",
-      "title": "HitMVP",
-      "description": "Hit MVP is a free tool to help you get your app idea across to developers.",
-      "longDescription": "It helps you break down your vision into clear requirements - user roles, features, screens, everything - fast. You’ll get ballpark cost and time estimates and a complete project plan that any developer can understand. It also has a complete project management system that will help track the development and avoid the painful planning and development mistakes that cost real time and money.",
-      "technologies": [
-        "Angular",
-        "Angular Material",
-        "TypeScript",
-        "HTML",
-        "Bootstrap",
-        "CSS",
-        "Firebase",
-        "Firebase Cloud",
-        "AnalogJS",
-        "RxJS"
-      ],
-      "features": [
-        "Automatic User Role Generation - Identify and define all necessary user roles for the application",
-        "Intelligent Feature Identification - Analyze app concept to determine essential functionalities",
-        "Screen Flow & Design Planning - Visualize screens and user journeys for better UI/UX",
-        "Task Management - Organize tasks and track development progress efficiently",
-        "Real-time Progress Tracking - Monitor milestones and overall project status",
-        "Cost & Time Estimation - Generate instant estimates for development timeline and budget"
-      ],
-      "imageUrl": "assets/svg/projects/HitMVP.png",
-      "adminUrl": "https://hitmvp.com/",
-      "userUrl": "",
-      "playStoreUrl": "",
-      "appStoreUrl": "",
-      "status": "completed",
-      "category": [
-        "web"
-      ],
-      "highlights": [
-        "Accuracy > 99% in order fulfilment",
-        "Delivery times reduced by 30%",
-        "Support for over 100 schools",
-        "Scalable to 10,000+ book SKUs"
-      ]
-    },
-    {
-      "id": "3",
-      "title": "Aircrew",
-      "description": "This is an Aircrew job interview training platform that prepares users (aspiring pilots/candidates) for Airlines and Military aviation interviews.",
-      "longDescription": "Aircrew Training System, explaining its purpose, features, and learning ecosystem. It highlights how the platform prepares candidates for Airline and Military interviews through mentorship, proctored devices, live classes, video solutions, and frequent assessments. I implemented this section to be responsive, well-structured, and easy to read, enabling users to understand the platform’s benefits, daily quizzes, mock exams, and integrated preparation for school, IIT-JEE, and NEET. My work ensures that the content clearly communicates the platform's value while enhancing user engagement and accessibility.",
-      "technologies": [
-        "Angular",
-        "Angular Material",
-        "TypeScript",
-        "HTML",
-        "Bootstrap",
-        "CSS",
-        "Firebase",
-        "Firebase Cloud",
-        "AnalogJS",
-        "RxJS"
-      ],
-      "features": [
-        "Practice Mode: Users receive questions in text form and can practice answering at their own pace.",
-        "Simulator Mode: Questions are delivered verbally via avatars, and users can record their answers via selfie video.",
-        "Feedback / Analysis: Users can analyze their body language, confidence, and verbal delivery.",
-        "Video solutions and recorded class backups",
-        "Comprehensive Mock Exams & frequent assessments",
-        "Question Bank: Over 1,600 questions across multiple domains, delivered randomly"
-      ],
-      "imageUrl": "assets/svg/projects/Aircrew.png",
-      "adminUrl": "https://aircrew-mockups.web.app/",
-      "userUrl": "",
-      "playStoreUrl": "",
-      "appStoreUrl": "",
-      "status": "completed",
-      "category": [
-        "web",
-        "mobile"
-      ],
-      "highlights": [
-        "Flexible fee refund option based on attendance",
-        "Strict no mobile policy and monitored learning environment",
-        "Dedicated mentor for every student",
-        "Transparent academic tracking with test results & performance analytics",
-        "Multiple success stories with high Aircrew job interview training platform"
-      ]
-    },
-    {
       "id": "4",
       "title": "Quantum Mosaic",
       "description": "An AI-powered platform to streamline and automate investment deal execution, closing the gap between strategy and execution for LPs, GPs, and investment teams.",
       "longDescription": "Quantum Mosaic (QM) is a modern platform built for Limited Partners (LPs) and empowering General Partners (GPs). Its mission is to reduce friction between strategic investment planning and operational execution. Leveraging real-time data, predictive analytics, and automation, QM helps investment firms evaluate more deals in less time, improve decision transparency, and optimize workflows to get higher ROI. With QM, investment processes are coordinated by design—minimizing manual overhead, enhancing insights, and enabling teams to spend more time on high-impact tasks rather than repetitive admin work.",
       "technologies": [
         "Angular",
-        "Angular Material",
-        "TypeScript",
-        "HTML",
-        "Bootstrap",
-        "CSS",
-        "Firebase",
         "Firebase Cloud",
-        "AnalogJS",
-        "RxJS"
+        "Firebase",
+        "RxJS",
+        "TypeScript",
+        "Angular Material",
+        "GenAI"
       ],
       "features": [
         "Deal evaluation acceleration (evaluate twice as many deals in half the time)",
@@ -454,50 +395,6 @@
       ]
     },
     {
-      "id": "7",
-      "title": "GoWow – The Social Service App",
-      "description": "Platform to connect verified NGOs, volunteers, and donors to make social impact through contributions and rewards",
-      "longDescription": "GoWow is a social service ecosystem that unites three types of users — NGOs, individuals (users), and businesses — to support social causes. Through GoWow, you can discover verified NGO profiles, donate materials, participate in volunteering opportunities, and track impact. The app incentivizes positive action by awarding points and coins, which can be redeemed for rewards. It emphasizes transparency, real needs, and community-engagement to create sustainable social change.",
-      "technologies": [
-        "Angular",
-        "Firebase Cloud",
-        "Firebase",
-        "RxJS",
-        "TypeScript",
-        "Angular Material",
-        "Ionic",
-        "Capacitor",
-        "Android Studio",
-        "XCode"
-      ],
-      "features": [
-        "Verified NGO profiles to ensure real and genuine needs",
-        "Donate materials and support causes",
-        "Volunteer opportunities listing and participation",
-        "Points & coins reward system for contributions",
-        "User-friendly interface with community-building features",
-        "Track verified hours of volunteering or contributions",
-        "Business and NGO collaboration"
-      ],
-      "imageUrl": "assets/svg/projects/gowow.webp",
-      "adminUrl": "",
-      "userUrl": "",
-      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.quadralyst.GoWow&hl=en_IN",
-      "appStoreUrl": "https://apps.apple.com/us/app/gowow-the-social-service-app/id6745549820",
-      "status": "completed",
-      "category": [
-        "mobile"
-      ],
-      "highlights": [
-        "Aggregate verified NGOs, volunteers, and donors on one platform",
-        "Earn rewards (points/coins) for social contributions",
-        "Transparent verification for contributions and materials",
-        "Business, user, NGO ecosystem model",
-        "Strong community involvement and impact tracking",
-        "Organises large-scale events like Samaaj Sewa Championship"
-      ]
-    },
-    {
       "id": "8",
       "title": "Mangosteen",
       "description": "Stylish cafe offering a blend of global & healthy cuisine with a relaxed, artistic ambiance",
@@ -586,35 +483,35 @@
     }
   ],
   "education": [
-    {
+      {
       "id": "1",
       "institution": "Patel College of Science & Technology, Indore",
-      "degree": "Master Of Technology",
-      "field": "Information Technology (IT)",
-      "startYear": 2021,
-      "endYear": 2023,
-      "grade": "8.0/10 CGPA",
-      "location": "Indore"
+      "degree": "Master of Computer Applications",
+      "field": "Computer Science",
+      "startYear": 2025,
+      "endYear": 2027,
+      "grade": "Running",
+      "location": "Indore (M.P.)"
     },
     {
       "id": "2",
-      "institution": "IES , IPS Academy Indore",
-      "degree": "Bachelor of Technology",
-      "field": "Computer Science Engineering ( CSE )",
-      "startYear": 2018,
-      "endYear": 2021,
-      "grade": "7.3/10 CGPA",
-      "location": "Indore"
+      "institution": "Atal Bihari Vajpayee College Indore",
+      "degree": "Bachelor of Commerce",
+      "field": "Computer Science",
+      "startYear": 2021,
+      "endYear": 2024,
+      "grade": "7.17/10 CGPA",
+      "location": "Indore (M.P.)"
     },
     {
       "id": "3",
-      "institution": "Govt. Polytechnic College , Sanawad",
-      "degree": "Diploma",
-      "field": "Computer Science Engineering ( CSE )",
-      "startYear": 2015,
-      "endYear": 2018,
-      "grade": "6.5/10 CGPA",
-      "location": "Sanawad"
+      "institution": "Govt Higher Secondary School",
+      "degree": "Higher Secondary",
+      "field": "Science",
+      "startYear": 2019,
+      "endYear": 2021,
+      "grade": "75/100",
+      "location": "Hatpipaliya"
     }
   ]
 }
